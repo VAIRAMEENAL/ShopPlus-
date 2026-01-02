@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopPlus</title>
+    <link rel="icon" type="image/x-icon" href="/IMAGES/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="/CSS/style.css">
+    <!--Navbar script-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+   
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+    <!-- Popper JS-->
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+
+     <!--Latest compiled JavaScript-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    
+  </head>
+
+<body>
+
+    <header>
+
+        <h1><b>Welcome to The ShopPlus</b></h1>
+
+    </header>
+
+    <nav class="navbar navbar-expand-md bg-dark navbar-dark sticky-top"
+        style="width:100%;margin:auto;border:2px solid lightpink;z-index:1;">
+
+
+        <button class="navbar-toggler" data-toggle="collapse" data-target="#demo"><span
+                class="navbar-toggler-icon"></span></button>
+
+        <div class="navbar-collapse collapse justify-content-center" id="demo">
+            <div class="navbar-brand" style="font-size:20px;"> <a class="nav-link" href="#demo">My ShopPlus</a></div>
+            <ul class="navbar-nav" style="text-align:center;">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#" onclick="displayItems(1)">HOME APPLIANCES</a>
+
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" href="#">COSTUMES</a>
+
+                    <div class="dropdown-menu" style="width:200px;margin:auto;">
+                        <div class="dropdown-item" role="button" onclick="displayItems(2)">Men's Wear</div>
+                        <div class="dropdown-item" role="button" onclick="displayItems(3)">Women's Wear</div>
+
+                    </div>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#" onclick="displayItems(4)">FOOD</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#" onclick="displayItems(5)">BOOKS</a>
+
+                </li>
+
+
+
+            </ul>
+        </div>
+
+    </nav>
+
+
+    <div class="slidebar">
+        <div id="demo" class="carousel slide" data-ride="carousel" data-interval="1500"
+            style="display: block; padding:0px; margin:auto; height:auto;">
+
+            <!-- Indicators -->
+            <ul class="carousel-indicators">
+                <li data-target="#demo" data-slide-to="0" class="active"></li>
+                <li data-target="#demo" data-slide-to="1"></li>
+                <li data-target="#demo" data-slide-to="2"></li>
+                <li data-target="#demo" data-slide-to="3"></li>
+                <li data-target="#demo" data-slide-to="4"></li>
+            </ul>
+
+            <!-- The slideshow -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="/IMAGES/AC.webp">
+                    <img src="/IMAGES/TV1.jpg"><br>
+                    <img src="/IMAGES/FRIDGE1.jpg">
+                    <img src="/IMAGES/WM1.jpg">
+
+                    <div class="carousel-caption">
+                        <h3 style="color:#4B0082;">HOME APPLIANCES</h3>
+                    </div>
+
+                </div>
+
+                <div class="carousel-item">
+                    <img src="/IMAGES/BLUE COAT.jpg">
+                    <img src="/IMAGES/Veshti1.jpg"><br>
+                    <img src="/IMAGES/SHIRT1.jpg">
+                    <img src="/IMAGES/JEANS1.jpg">
+
+
+
+                    <div class="carousel-caption">
+                        <h3 style="color:#4B0082">MEN'S WEAR</h3>
+                    </div>
+                </div>
+
+
+                <div class="carousel-item">
+                    <img src="/IMAGES/Saree.png">
+                    <img src="/IMAGES/Kurti1.png"><br>
+                    <img src="/IMAGES/lehanga1.png">
+                    <img src="/IMAGES/T-shirt1.png">
+
+
+                    <div class="carousel-caption">
+                        <h3 style="color:#4B0082">WOMEN'S WEAR</h3>
+                    </div>
+                </div>
+
+
+                <div class="carousel-item">
+                    <img src="/IMAGES/biscoff.jpeg">
+                    <img src="/IMAGES/lays1.jpg"><br>
+                    <img src="/IMAGES/noodles1.jpg">
+                    <img src="/IMAGES/jam.jpeg">
+
+
+                    <div class="carousel-caption">
+                        <h3 style="color:#4B0082">FOODS</h3>
+                    </div>
+                </div>
+
+
+                <div class="carousel-item">
+                    <img src="/IMAGES/bb.jpeg">
+                    <img src="/IMAGES/CHETAN.webp"><br>
+                    <img src="/IMAGES/science.webp">
+                    <img src="/IMAGES/cinderella1.jpg">
+
+
+                    <div class="carousel-caption">
+                        <h3 style="color:#4B0082">BOOKS</h3>
+                    </div>
+                </div>
+
+
+                <a class="carousel-control-prev" href="#demo" data-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </a>
+                <a class="carousel-control-next" href="#demo" data-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h5><b>© 2025 ShopPlus</b></h5>
+            <h5><b>Email: support@shopplus.com</b></h5>
+        </div>
+    </footer>
+
+
+
+    <div id="flexOutput"></div>
+    <div id="finalBill"></div>
+    <div id="bankInfo" style="display:none;"></div>
+    
+
+
+    
+
+
+
+    <script src="/JS/displayItems.js"></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    
+    
+</body>
+
+</html>
